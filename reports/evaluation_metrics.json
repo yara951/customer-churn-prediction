@@ -1,0 +1,11 @@
+{
+    "model": "XGBoost",
+    "roc_auc": 0.8467087757369087,
+    "average_precision": 0.6619103111377654,
+    "default_threshold": 0.5,
+    "optimized_threshold": 0.08,
+    "default_cost": 93400,
+    "optimized_cost": 36200,
+    "cost_savings": 57200,
+    "savings_percentage": 61.24197002141327
+}

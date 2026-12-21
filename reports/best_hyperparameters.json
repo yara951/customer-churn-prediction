@@ -1,0 +1,25 @@
+{
+    "logistic_regression": {
+        "model__C": 1,
+        "model__class_weight": null
+    },
+    "random_forest": {
+        "model__class_weight": null,
+        "model__max_depth": 6,
+        "model__max_features": 0.5,
+        "model__min_samples_leaf": 15,
+        "model__min_samples_split": 20,
+        "model__n_estimators": 463
+    },
+    "xgboost": {
+        "model__colsample_bytree": 0.9897579230664666,
+        "model__gamma": 4.931053722398015,
+        "model__learning_rate": 0.10746560970822495,
+        "model__max_depth": 2,
+        "model__min_child_weight": 9,
+        "model__n_estimators": 311,
+        "model__reg_alpha": 0.2577077790075126,
+        "model__reg_lambda": 0.42022478434288013,
+        "model__subsample": 0.6532740500894999
+    }
+}
