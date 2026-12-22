@@ -1,5 +1,16 @@
 # Customer Churn Prediction — End-to-End Machine Learning Project
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-B91C1C?style=for-the-badge)
+![SHAP](https://img.shields.io/badge/SHAP-7C3AED?style=for-the-badge)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
 An end-to-end Machine Learning project designed to identify customers at risk of churn in the telecommunications industry, optimize customer retention strategies, and minimize business costs through cost-sensitive decision-making.
 
 The project covers the complete Machine Learning lifecycle, from exploratory data analysis and model development to experiment tracking, model serving through a REST API, and an interactive web application.
