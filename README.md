@@ -37,6 +37,24 @@ Rather than focusing exclusively on predictive accuracy, the project incorporate
 
 The optimized classification threshold identifies 356 out of 374 churners in the held-out test set, compared with 197 using the default threshold.
 
+## Application Preview
+
+The interactive Streamlit application allows users to enter customer information, estimate churn probability, and identify customers who may require retention interventions.
+
+### Customer Information Interface
+
+The application collects demographic information, subscribed services, contract details, and billing information through an interactive form.
+
+![Streamlit Application](reports/figures/screenshots/streamlit_interface.png)
+
+### Real-Time Prediction
+
+Customer data is submitted to the FastAPI backend, which applies the trained Machine Learning pipeline and returns the churn probability and predicted class.
+
+![Churn Prediction Results](reports/figures/screenshots/streamlit_prediction.png)
+
+In this example, the model estimates a churn probability of **66.40%**, classifying the customer as being at risk of churn based on the optimized classification threshold of 0.08.
+
 ## Dataset
 
 The project uses the Telco Customer Churn dataset, containing customer demographic information, subscribed services, contract details, and billing information.
@@ -105,6 +123,27 @@ Model performance is evaluated using both statistical and business-oriented metr
 
 Model explainability analysis is performed to investigate the contribution of customer characteristics to churn predictions and support the interpretation of model behavior.
 
+#### Global Feature Importance
+
+SHAP values are used to quantify the contribution of individual features to model predictions and identify the most influential variables across customers.
+
+![SHAP Global Feature Importance](reports/figures/shap_bar_plot.png)
+
+#### Feature Impact on Predictions
+
+The SHAP beeswarm plot illustrates how feature values influence model predictions, highlighting both the direction and magnitude of their contributions.
+
+![SHAP Beeswarm Plot](reports/figures/shap_beeswarm_plot.png)
+
+#### Individual Customer Explanation
+
+Local explanations provide insight into why a specific customer receives a high churn risk score.
+
+The waterfall plot illustrates how individual feature contributions move the model output away from its baseline value.
+
+![SHAP Waterfall High-Risk Customer](reports/figures/shap_waterfall_high_risk.png)
+
+
 ### 6. Experiment Tracking and Model Management
 
 MLflow is integrated into the training workflow to support reproducibility and model lifecycle management.
@@ -116,6 +155,26 @@ MLflow is integrated into the training workflow to support reproducibility and m
 - Model versioning through MLflow Model Registry.
 - PostgreSQL backend storage.
 - Model reproducibility verification.
+
+
+#### MLflow Experiment Tracking
+
+MLflow is used to track Machine Learning experiments, record hyperparameters, log evaluation metrics, and store model artifacts.
+
+A PostgreSQL database serves as the backend store for experiment metadata, supporting experiment traceability and reproducibility.
+
+![MLflow Experiment Tracking](reports/figures/screenshots/mlflow_experiments.png)
+
+#### MLflow Model Registry
+
+The trained XGBoost pipeline is registered in the MLflow Model Registry to support model versioning, traceability, and lifecycle management.
+
+Multiple model versions are maintained, and model aliases are used to identify selected versions independently of their version numbers.
+
+![MLflow Model Registry](reports/figures/screenshots/mlflow_registry.png)
+
+
+
 
 ### 7. Modular Python Development
 
@@ -319,6 +378,14 @@ Access the application at:
 The prediction application uses the locally serialized model and does not require an active MLflow or PostgreSQL server for inference.
 
 ## API Documentation
+
+### Interactive API Documentation
+
+The prediction service is exposed through a FastAPI REST API with automatically generated Swagger UI documentation.
+
+The API provides dedicated endpoints for health monitoring and customer churn prediction, with request and response validation implemented using Pydantic.
+
+![FastAPI Swagger Documentation](reports/figures/screenshots/fastapi_swagger.png)
 
 ### GET /health
 
