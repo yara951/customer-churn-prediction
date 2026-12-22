@@ -1,0 +1,9 @@
+{
+    "model_name": "XGBoost",
+    "model_filename": "xgboost_pipeline.joblib",
+    "classification_threshold": 0.08,
+    "positive_class": 1,
+    "negative_class": 0,
+    "cost_fn": 500,
+    "cost_fp": 50
+}
